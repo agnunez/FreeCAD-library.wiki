@@ -1,6 +1,6 @@
 Welcome to the FreeCAD-library wiki!
 
-Please, check main library. This is just a for for adding useful parts to FreeCAD general library 
+Please, check main library. This is just a fork for adding useful parts to FreeCAD general library 
 while learning..
 
 Personal contributions:
